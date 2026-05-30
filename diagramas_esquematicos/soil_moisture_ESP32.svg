@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <style>text { font-family: Arial, sans-serif; font-size: 14px; }</style>
+  <rect x="20" y="60" width="220" height="180" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="30" y="85" font-weight="bold">ESP32 DevKit v1</text>
+  <line x1="120" y1="120" x2="120" y2="180" stroke="#333" stroke-width="1" stroke-dasharray="4 2"/>
+  <circle cx="120" cy="150" r="4" fill="#333"/>
+  <text x="135" y="155">GPIO34</text>
+  <circle cx="120" cy="180" r="4" fill="#333"/>
+  <text x="135" y="185">GND</text>
+
+  <rect x="340" y="80" width="220" height="140" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="350" y="105" font-weight="bold">Higrómetro de suelo</text>
+  <text x="350" y="135">OUT</text>
+  <text x="350" y="165">VCC</text>
+  <text x="350" y="195">GND</text>
+
+  <line x1="150" y1="145" x2="340" y2="145" stroke="#0077cc" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="190" y="135" fill="#0077cc">OUT</text>
+  <line x1="150" y1="175" x2="340" y2="175" stroke="#44aa44" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="190" y="165" fill="#44aa44">VCC</text>
+  <line x1="150" y1="205" x2="340" y2="205" stroke="#aa4444" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="190" y="195" fill="#aa4444">GND</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260">
+  <style>text { font-family: Arial, sans-serif; font-size: 14px; }</style>
+  <rect x="40" y="40" width="200" height="140" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="60" y="70" font-weight="bold">ESP32</text>
+  <text x="60" y="100">USB -> PC</text>
+  <text x="60" y="130">Wi-Fi</text>
+  <text x="60" y="160">GPIO libres</text>
+
+  <rect x="340" y="40" width="200" height="140" rx="10" fill="#eef9ff" stroke="#333" stroke-width="2"/>
+  <text x="360" y="70" font-weight="bold">Red Wi-Fi</text>
+  <text x="360" y="100">Router/Ap</text>
+  <text x="360" y="130">Internet</text>
+
+  <rect x="200" y="190" width="200" height="50" rx="10" fill="#fff4e5" stroke="#333" stroke-width="2"/>
+  <text x="220" y="220" font-weight="bold">ThingSpeak / Adafruit IO / MQTT</text>
+
+  <line x1="240" y1="160" x2="240" y2="190" stroke="#0077cc" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="250" y="175" fill="#0077cc">Wi-Fi</text>
+  <line x1="240" y1="100" x2="340" y2="100" stroke="#44aa44" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="155" y="90" fill="#44aa44">Señal inalámbrica</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+  </defs>
+</svg>

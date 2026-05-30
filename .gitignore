@@ -1,0 +1,30 @@
+# VS Code
+.vscode/
+
+# PlatformIO
+.pio/
+.pioenvs/
+libdeps/
+
+# Arduino
+*.tmp
+*.log
+*.bin
+*.elf
+*.hex
+*.eep
+*.map
+*.d
+*.sym
+*.lss
+*.eep
+*.eep.hex
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional editor files
+.idea/
+*.swp
+*~

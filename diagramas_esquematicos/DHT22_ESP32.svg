@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <style>text { font-family: Arial, sans-serif; font-size: 14px; }</style>
+  <rect x="20" y="60" width="220" height="180" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="30" y="85" font-weight="bold">ESP32 DevKit v1</text>
+  <line x1="120" y1="90" x2="120" y2="180" stroke="#333" stroke-width="1" stroke-dasharray="4 2"/>
+  <circle cx="120" cy="120" r="4" fill="#333"/>
+  <text x="135" y="125">GPIO15</text>
+  <circle cx="120" cy="150" r="4" fill="#333"/>
+  <text x="135" y="155">3.3V</text>
+  <circle cx="120" cy="180" r="4" fill="#333"/>
+  <text x="135" y="185">GND</text>
+  
+  <rect x="340" y="60" width="220" height="180" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="350" y="85" font-weight="bold">Sensor DHT22</text>
+  <text x="350" y="115">DATA</text>
+  <text x="350" y="145">VCC</text>
+  <text x="350" y="175">GND</text>
+
+  <line x1="150" y1="118" x2="340" y2="118" stroke="#0077cc" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="190" y="105" fill="#0077cc">DATA</text>
+  <line x1="150" y1="148" x2="340" y2="148" stroke="#44aa44" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="190" y="135" fill="#44aa44">3.3V</text>
+  <line x1="150" y1="178" x2="340" y2="178" stroke="#aa4444" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="190" y="165" fill="#aa4444">GND</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+  </defs>
+</svg>

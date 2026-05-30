@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320">
+  <style>text { font-family: Arial, sans-serif; font-size: 14px; }</style>
+  <rect x="20" y="60" width="220" height="180" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="30" y="85" font-weight="bold">ESP32 DevKit v1</text>
+  <circle cx="120" cy="120" r="4" fill="#333"/><text x="135" y="125">GPIO25</text>
+  <circle cx="120" cy="150" r="4" fill="#333"/><text x="135" y="155">5V / 3.3V</text>
+  <circle cx="120" cy="180" r="4" fill="#333"/><text x="135" y="185">GND</text>
+
+  <rect x="280" y="60" width="220" height="180" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="290" y="85" font-weight="bold">Módulo relé</text>
+  <text x="290" y="115">IN</text>
+  <text x="290" y="145">VCC</text>
+  <text x="290" y="175">GND</text>
+  <text x="290" y="205">COM / NO</text>
+
+  <line x1="150" y1="120" x2="280" y2="120" stroke="#0077cc" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="185" y="110" fill="#0077cc">IN</text>
+  <line x1="150" y1="150" x2="280" y2="150" stroke="#44aa44" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="185" y="140" fill="#44aa44">VCC</text>
+  <line x1="150" y1="180" x2="280" y2="180" stroke="#aa4444" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="185" y="170" fill="#aa4444">GND</text>
+
+  <rect x="540" y="90" width="120" height="120" rx="10" fill="#eef9ff" stroke="#333" stroke-width="2"/>
+  <text x="555" y="115" font-weight="bold">Bomba / Válvula</text>
+  <text x="555" y="145">+ Entrada</text>
+  <text x="555" y="175">- Tierra</text>
+
+  <line x1="500" y1="205" x2="540" y2="205" stroke="#cc7700" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="455" y="195" fill="#cc7700">NO -> + Entrada</text>
+  <line x1="500" y1="175" x2="540" y2="175" stroke="#555" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="455" y="165" fill="#555">COM -> Fuente +</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#333"/>
+    </marker>
+  </defs>
+</svg>
