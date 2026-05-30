@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository files
+        run: |
+          echo "Checking core files..."
+          test -f README.md || (echo 'README.md missing' && exit 1)
+          test -f INSTALLATION.md || (echo 'INSTALLATION.md missing' && exit 1)
+          echo "Files present."
+      - name: Lint Markdown (optional)
+        run: |
+          if command -v markdownlint >/dev/null 2>&1; then
+            markdownlint **/*.md || true
+          else
+            echo 'markdownlint not installed; skipping lint'
+          fi
